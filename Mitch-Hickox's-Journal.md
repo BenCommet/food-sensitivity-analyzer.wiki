@@ -5,4 +5,3 @@
 
 1/15/2017   3:00pm-5:25pm    Github Bootcamp.
 
-![](C:\Users\mitch\Downloads\Selection_004.png)
