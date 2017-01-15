@@ -2,3 +2,7 @@
 1/12/2016 10:40am-10:55am    Downloaded and set up Git and set up journal.  
 
 1/13/2017   2:00pm-3:00pm    Team meeting with Dr. Moore.
+
+1/15/2017   3:00pm-5:25pm    Github Bootcamp.
+
+![](C:\Users\mitch\Downloads\Selection_004.png)
