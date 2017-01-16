@@ -6,3 +6,4 @@
 1/15/2017   3:00pm-5:25pm    Github Bootcamp.
 
 ![](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/githubBootcampScreenshots/mitchGithubBootcamp.png)
+![](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/githubBootcampScreenshots/mitchGithubBootcamp2.png)
