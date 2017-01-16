@@ -7,3 +7,5 @@
 
 ![](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/githubBootcampScreenshots/mitchGithubBootcamp.png)
 ![](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/githubBootcampScreenshots/mitchGithubBootcamp2.png)
+
+1/16/2017   6:20am-6:45am    Worked on prospectus.
