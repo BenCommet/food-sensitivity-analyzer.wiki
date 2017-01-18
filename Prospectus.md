@@ -9,22 +9,31 @@
 + Ben: Gaining experience in building a backend database system. Improving my frontend javascript skills. And learning how to package web apps for mobile using React Native.
 
 ## Backlog
+### Responsive, Cross-Platform Design
+* Webapp that fits to whatever screen the user displays the website on.
+* Mobile apps released through the Apple App Store and the Google Play Store using React Native.
+
 ### Daily Journal
 * Functionality to enter information on daily food intake.
 * Suggestions based on a database of foods.
+* Allow user to input one item of food (eg. Subway Turkey Club) and populate all the ingredients without forcing the user to manual enter each one.
 
 ### System Predictor
 * Predict symptoms
 * Suggestions based on a database of foods.
 * Potentially plots of likelihood.
 
-
+### Symptom Predictor
+* Predict the causes of a user's symptoms by looking for correlations between what they eat and their symptoms
+* Show statistical accuracy of prediction from the data analysis.
+* Plot the likelihood of a symptom being caused by different ingredients, this can be used when their are multiple potential culprits.
 
 ## Anticipated Platform and Tooling
 * A LAMP stack on EOS. That is, an Apache server running MySQL and PHP on the Linux machines.
 * A frontend webapp using React. 
 * Chart.js a graphing library we will use to present the data in an attractive way.
 * To release native apps for iOS and Android we will use React Native
+
 ## Ethical Considerations
 * 1.02. Moderate the interests of the software engineer, the employer, the client and the users with the public good.
 * 1.03. Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.
