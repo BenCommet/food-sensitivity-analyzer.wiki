@@ -18,10 +18,9 @@
 * Suggestions based on a database of foods.
 * Allow user to input one item of food (eg. Subway Turkey Club) and populate all the ingredients without forcing the user to manual enter each one.
 
-### System Predictor
-* Predict symptoms
-* Suggestions based on a database of foods.
-* Potentially plots of likelihood.
+### Symptom Tracker
+* Track symptoms placed in the journal by the user
+* Visually plot what the days the user was affected by a particular symptom
 
 ### Symptom Predictor
 * Predict the causes of a user's symptoms by looking for correlations between what they eat and their symptoms
