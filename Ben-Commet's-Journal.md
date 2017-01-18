@@ -4,3 +4,5 @@
 
 1/13/2017 2:00 - 3:00 Initial meeting with Dr. Moore.
 
+1/16/2017 Git Bootcamp Screenshots
+![git output screenshot](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/githubBootcampScreenshots/bens-bootcamp-screenshot.PNG)
