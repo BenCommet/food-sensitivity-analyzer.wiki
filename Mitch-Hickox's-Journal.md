@@ -9,3 +9,7 @@
 ![](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/githubBootcampScreenshots/mitchGithubBootcamp2.png)
 
 1/16/2017   6:20am-6:45am    Worked on prospectus.
+
+1/16/2017   6:00pm-9:30pm    Studied PHP in preparation.
+
+1/18/2017   2:30pm-3:30pm    Worked on prospectus.
