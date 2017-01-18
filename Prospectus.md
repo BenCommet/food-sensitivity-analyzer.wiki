@@ -19,4 +19,5 @@
 * Potentially plots of likelihood.
 
 ### Anticipated Platform and Tooling
-* 
+* A LAMP stack on EOS. That is, an Apache server running MySQL and PHP on the Linux machines.
+* A frontend webapp using React. 
