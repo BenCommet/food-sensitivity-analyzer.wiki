@@ -1,8 +1,13 @@
-1/11/2016 5:15 - 5:45pm Created Git Repo and set up a meeting with our sponsor, Doctor Moore.
+##Total Time: 5:30
 
-1/13/2017 1:00 - 1:30 Created slack channel and integrated our slack with github
+* 1/11/2016 5:15 - 5:45pm Created Git Repo and set up a meeting with our sponsor, Doctor Moore.
 
-1/13/2017 2:00 - 3:00 Initial meeting with Dr. Moore.
+* 1/13/2017 1:00 - 1:30pm Created slack channel and integrated our slack with github
 
-1/16/2017 Git Bootcamp Screenshots
+* 1/13/2017 2:00 - 3:00pm Initial meeting with Dr. Moore.
+
+* 1/13/2017 3:00 - 4:00pm Discussed how we would proceed with the project.
+
+* 1/16/2017 Git Bootcamp Screenshots
 ![git output screenshot](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/githubBootcampScreenshots/bens-bootcamp-screenshot.PNG)
+* 1/18/2017 2:00 - 3:30pm Edited github wiki to add in our prospectus.
