@@ -1,5 +1,5 @@
 
-#Running Total: 13 hours 35 minutes
+#Running Total: 17 hours 15 minutes
 1/12/2016 10:40am-10:55am    Downloaded and set up Git and set up journal.  
 
 1/13/2017   2:00pm-3:00pm    Team meeting with Dr. Moore.
@@ -20,3 +20,7 @@
 1/25/2017   2:00pm-4:00pm    Team meeting with client followed by private team meeting.
 
 1/26/2017   8:00pm-9:00pm    Worked on prospectus.
+
+1/30/2017   5:15pm-7:15pm    Worked on server.
+
+1/31/2017   7:00pm-8:40pm    Worked on server.
