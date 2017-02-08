@@ -27,4 +27,4 @@
 
 2/6/2017    1:00pm-2:30pm    Created issues and milestones.
 
-2/7/2017    6:00pm-8:30pm
+2/7/2017    6:00pm-8:30pm    Added database printing and insertion code to server.
