@@ -14,3 +14,6 @@
 * 2/6/2017 2:00 - 4:00pm Met with team and figured out values for our burndown ch.art
 * 2/6/2017 8:00 - 11:30pm Set up Linux for development environment.
 * 2/7/2017 10:30pm - 1:30am Worked on configuring react native.
+* 2/8/2017 9:00 - 12:00pm Started work on loading screen
+* 2/9/2017 10:00pm - 1:30am Continued work on loading screen and configured mobile development environment.
+* 2/10/2017 9:30 - 11:30 Finished mobile development configuration continued work on login screen.
