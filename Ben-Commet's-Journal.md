@@ -1,4 +1,4 @@
-##Total Time: 5:30
+##Total Time: 24:30
 
 * 1/11/2016 5:15 - 5:45pm Created Git Repo and set up a meeting with our sponsor, Doctor Moore.
 
