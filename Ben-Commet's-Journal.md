@@ -1,4 +1,4 @@
-##Total Time: 24:30
+##Total Time: 32:30
 
 * 1/11/2016 5:15 - 5:45pm Created Git Repo and set up a meeting with our sponsor, Doctor Moore.
 
@@ -11,6 +11,8 @@
 * 1/16/2017 Git Bootcamp Screenshots
 ![git output screenshot](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/githubBootcampScreenshots/bens-bootcamp-screenshot.PNG)
 * 1/18/2017 2:00 - 3:30pm Edited github wiki to add in our prospectus.
+* 1/28/2017 4:00 - 8:00pm Worked on UX mockups
+* 1/29/2017 8:00 - 12:00pm Worked on UX Mockups and feasability study
 * 2/6/2017 2:00 - 4:00pm Met with team and figured out values for our burndown ch.art
 * 2/6/2017 8:00 - 11:30pm Set up Linux for development environment.
 * 2/7/2017 10:30pm - 1:30am Worked on configuring react native.
