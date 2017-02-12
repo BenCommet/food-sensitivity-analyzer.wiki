@@ -20,3 +20,4 @@
 * 2/9/2017 10:00pm - 1:30am Continued work on loading screen and configured mobile development environment.
 * 2/10/2017 9:30 - 11:30am Finished mobile development configuration continued work on login screen.
 * 2/10/2017 8:00 - 11:00pm Worked on login and sign up pages, started playing with native base, a snazzy set of react native components.
+* 2/11/2017 1:00 - 6:00pm Continued working on react native pages, integrated native base fully into login and sign up pages. We know have a snazzy lil' header.
