@@ -1,5 +1,5 @@
 
-#Running Total: 21 hours 15 minutes
+#Running Total: 29 hours 45 minutes
 1/12/2016 10:40am-10:55am    Downloaded and set up Git and set up journal.  
 
 1/13/2017   2:00pm-3:00pm    Team meeting with Dr. Moore.
@@ -28,3 +28,6 @@
 2/6/2017    1:00pm-2:30pm    Created issues and milestones.
 
 2/7/2017    6:00pm-8:30pm    Added database printing and insertion code to server.
+
+2/13/2017   2:00pm-10:30pm   Worked on server test page. Added querying, deletion, insertion, and update capabilities.
+                             Also prints HTML $_POST and $_GET arrays.
