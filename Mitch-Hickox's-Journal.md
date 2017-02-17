@@ -1,5 +1,5 @@
 
-#Running Total: 29 hours 45 minutes
+#Running Total: 38 hours 30 minutes
 1/12/2016 10:40am-10:55am    Downloaded and set up Git and set up journal.  
 
 1/13/2017   2:00pm-3:00pm    Team meeting with Dr. Moore.
@@ -31,3 +31,7 @@
 
 2/13/2017   2:00pm-10:30pm   Worked on server test page. Added querying, deletion, insertion, and update capabilities.
                              Also prints HTML $_POST and $_GET arrays.
+
+2/16/2017   8:00am-2:00pm 
+            5:00pm-9:45pm    Created actual server page. Testing page was not suitable to be actual server. So a separate                   page was needed. Added loading codes for data request. Server complete. Just needs debugging with client info.
+
