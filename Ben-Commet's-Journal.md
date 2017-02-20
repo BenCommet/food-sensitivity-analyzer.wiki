@@ -21,3 +21,7 @@
 * 2/10/2017 9:30 - 11:30am Finished mobile development configuration continued work on login screen.
 * 2/10/2017 8:00 - 11:00pm Worked on login and sign up pages, started playing with native base, a snazzy set of react native components.
 * 2/11/2017 1:00 - 6:00pm Continued working on react native pages, integrated native base fully into login and sign up pages. We know have a snazzy lil' header.
+* 2/17/2017 3:00 - 7:30pm Added in support for react native vector icons, began work on navigating between screens
+* 2/18/2017 1:00 - 4:00pm Finalized text input design using react native text input effects
+* 2/18/2017 7:00 - 12:00pm Began work on Journal page
+* 2/19/2017 3:00 - 9:00pm Got card list functionality working on the journal page
