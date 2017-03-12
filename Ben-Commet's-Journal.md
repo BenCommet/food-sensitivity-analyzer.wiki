@@ -26,3 +26,6 @@
 * 2/18/2017 1:00 - 4:00pm Finalized text input design using react native text input effects
 * 2/18/2017 7:00 - 12:00pm Began work on Journal page
 * 2/19/2017 3:00 - 9:00pm Got card list functionality working on the journal page
+* 3/8/2017 1:00 - 7:00pm Configured Mac for use with react native and began process of getting an ioS version of the application
+* 3/11/2017 1:00 - 3:00pm Got iOS App running, still needs a few things
+* 3/12/2017 3:00 - 7:00pm Worked with Mitch on configuring app and getting the cards page synced up
