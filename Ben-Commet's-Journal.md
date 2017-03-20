@@ -29,3 +29,9 @@
 * 3/8/2017 1:00 - 7:00pm Configured Mac for use with react native and began process of getting an ioS version of the application
 * 3/11/2017 1:00 - 3:00pm Got iOS App running, still needs a few things
 * 3/12/2017 3:00 - 7:00pm Worked with Mitch on configuring app and getting the cards page synced up
+* 3/18/2017 3:00 - 6:00pm Worked on Modals
+* 3/18/2017 7:00 11:30pm Attempted to enable adding and removing of new journal entries
+* 3/19/2017 1:00 - 4:00pm Built functions with the appropriate hooks that will enable Mitch to write code to add and delete journal entries from the server
+* 3/19/2017 4:00pm - 9:00pm Met with Mitch and got Journal adding and deleting up and running both on server-side and within the gui
+* 3/19/2017 10:00pm - 12:00am Finished up the sprint 2 report with mitchel
+* 3/20/2017 10:00am - 11:00am Finalized some delete GUI functions and pushed Sprint 2 commit
