@@ -1,5 +1,6 @@
 
 #Running Total: 66 hours 30 minutes
+
 1/12/2016 10:40am-10:55am    Downloaded and set up Git and set up journal.  
 
 1/13/2017   2:00pm-3:00pm    Team meeting with Dr. Moore.
@@ -43,3 +44,4 @@
 
 3/12/2017   3:00pm-7:00pm     Ben and I met to work on journal data requests.
 
+3/19/2017   8:00am-8:00pm     Worked on several parts of the project and worked with Ben.
