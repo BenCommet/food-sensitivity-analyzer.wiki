@@ -1,4 +1,4 @@
-##Total Time: 92.5 hours
+##Total Time: 96.5 hours
 
 * 1/11/2016 5:15 - 5:45pm Created Git Repo and set up a meeting with our sponsor, Doctor Moore.
 
@@ -29,6 +29,7 @@
 * 3/8/2017 1:00 - 7:00pm Configured Mac for use with react native and began process of getting an ioS version of the application
 * 3/11/2017 1:00 - 3:00pm Got iOS App running, still needs a few things
 * 3/12/2017 3:00 - 7:00pm Worked with Mitch on configuring app and getting the cards page synced up
+* 3/16/2017 6:00 - 11:00pm Got date picker synced up with current date and passing its value correctly
 * 3/18/2017 3:00 - 6:00pm Worked on Modals
 * 3/18/2017 7:00 11:30pm Attempted to enable adding and removing of new journal entries
 * 3/19/2017 1:00 - 4:00pm Built functions with the appropriate hooks that will enable Mitch to write code to add and delete journal entries from the server
