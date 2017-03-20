@@ -1,5 +1,5 @@
 
-#Running Total: 66 hours 30 minutes
+#Running Total: 78 hours 30 minutes
 
 1/12/2016 10:40am-10:55am    Downloaded and set up Git and set up journal.  
 
