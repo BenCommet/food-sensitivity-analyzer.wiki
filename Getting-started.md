@@ -10,20 +10,26 @@ After installing Android Studio click configure and select sdk manager from the 
 Next click on the tools tab, click the show package details box, check all the build tools after 23.0.1 and click apply.
 # Add image
 
-####Java
+#### Java
 Grab jdk 8 from the oracle [downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) page.
 #### Environment Variables
 
 
 
-##NPM
-####Windows
+## Installing NPM
+#### Windows
 There are multiple ways of installing NPM on Windows machines. I would recommend using the [Chocolatey](https://chocolatey.org/) package manager. After installing chocolatey enter the following commands in CMD or powershell:
 `choco install nodejs.install`
 `choco install python2`
 
-####Mac and Linux
+#### Mac and Linux
 Setting up npm on Mac and Linux 
+
+## Installing React Native and Dependencies
+#### React Native command line interface 
+`npm install -g react-native-cli`
+#### Installing third party dependencies
+All the third party dependencies are stored in the package.json file located at the root of the food_sense folder. Npm will handle installing these and all of their dependencies with the simple command `npm install `
 
 
 
