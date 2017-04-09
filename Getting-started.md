@@ -7,11 +7,23 @@ React native requires the android 6.0.0 sdk and the 23.0.1 build tools (They cha
 #### Sdk Manager
 After installing Android Studio click configure and select sdk manager from the drop down. Check the box for Android 6.0 and click apply. Both of these operations will take quite a while. The progress bars are notoriously inaccurate so don't worry if it feels like it's taking too long.
 # Add image
-Next click on the tools tab and check all the build tools after 23.0.1 and click apply
+Next click on the tools tab, click the show package details box, check all the build tools after 23.0.1 and click apply.
 # Add image
+
+####Java
+Grab jdk 8 from the oracle [downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) page.
+#### Environment Variables
+
+
 
 ##NPM
 ####Windows
+There are multiple ways of installing NPM on Windows machines. I would recommend using the [Chocolatey](https://chocolatey.org/) package manager. After installing chocolatey enter the following commands in CMD or powershell:
+`choco install nodejs.install`
+`choco install python2`
+
+####Mac and Linux
+Setting up npm on Mac and Linux 
 
 
 
