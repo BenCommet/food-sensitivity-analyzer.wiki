@@ -4,7 +4,7 @@ Food Sensitivity Analyzer is a cross-platform app that helps users discover corr
 ## Development Links
 [Running the react native application](https://github.com/BenCommet/food-sensitivity-analyzer/wiki/React-Native-Setup)
 
-[Creating a Server instance](https://github.com/BenCommet/food-sensitivity-analyzer/wiki/Creating-a-Server)
+[Creating a Server instance](https://github.com/BenCommet/food-sensitivity-analyzer/wiki/Creating-the-LAMP-Stack-Server)
 
 [PHP References](https://github.com/BenCommet/food-sensitivity-analyzer/wiki/PHP-Reference)
 
