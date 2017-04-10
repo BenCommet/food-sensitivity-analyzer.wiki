@@ -23,11 +23,11 @@ After you add the JAVA_HOME variable, next add the ANDROID_HOME variable the sam
 
 ![android sdk install location](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/android_sdk_location.PNG)
 
+The last change we will make will be adding the android tools and platform tools to your path, This is done by clicking on the path variable and then adding ANDROID_HOME + the locations in the screenshot as path variables.
+
 ![editing path variable screenshot](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/edit_path_variable.PNG)
 #### Mac/Linux
-For mac this [Stack Overflow's](http://stackoverflow.com/questions/19986214/setting-android-home-enviromental-variable-on-mac-os-x) first response should be all you need to get your environment variables set up.
-On linux just add the locations described above 
-# TODO
+For mac or linux this [Stack Overflow's](http://stackoverflow.com/questions/19986214/setting-android-home-enviromental-variable-on-mac-os-x) first response should be all you need to get your environment variables set up.
 
 ## Installing NPM
 #### Windows
