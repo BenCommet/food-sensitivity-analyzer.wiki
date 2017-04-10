@@ -6,9 +6,9 @@ React native requires the android 6.0.0 sdk and the 23.0.1 build tools (They cha
 
 #### Sdk Manager
 After installing Android Studio click configure and select sdk manager from the drop down. Check the box for Android 6.0 and click apply. Both of these operations will take quite a while. The progress bars are notoriously inaccurate so don't worry if it feels like it's taking too long.
-# Add image
-Next click on the tools tab, click the show package details box, check all the build tools after 23.0.1 and click apply.
 ![android sdk installer ui](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/6.0_sdk.PNG)
+Next click on the tools tab, click the show package details box, check all the build tools after 23.0.1 and click apply.
+![android build tools installer ui](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/build_tools.PNG)
 
 #### Java
 Grab jdk 8 from the oracle [downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) page.
