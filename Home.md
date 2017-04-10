@@ -10,3 +10,8 @@ Food Sensitivity Analyzer is a cross-platform app that helps users discover corr
 
 [Third Party NPM Libraries](https://github.com/BenCommet/food-sensitivity-analyzer/wiki/Third-Party-NPM-Libraries)
 
+## Helpful Articles
+[Using d3 and React](http://hswolff.com/blog/react-native-art-and-d3/)
+
+[Tutorial on using State in React Native](https://www.tutorialspoint.com/react_native/react_native_state.htm)
+
