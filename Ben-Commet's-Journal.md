@@ -37,3 +37,9 @@
 * 3/19/2017 4:00pm - 9:00pm Met with Mitch and got Journal adding and deleting up and running both on server-side and within the gui
 * 3/19/2017 10:00pm - 12:00am Finished up the sprint 2 report with mitchel
 * 3/20/2017 10:00am - 11:00am Finalized some delete GUI functions and pushed Sprint 2 commit
+********
+* 3/30/2017 2:00pm - 4:00pm Worked with Mitch on cleaning up git repo, planning Sprint 3, and beginning the creation of a functioning query for displaying data.
+* 3/30/2017 5:00pm - 9:00pm Began work on integrating charts into our application.
+* 3/30/2017 6:00pm - 10:00pm Researching different ways of integrating charts into the application
+* 4/1/2017 1:00pm - 3:00pm Played around with integrating a chart.js, decided to go with an alternative
+* 4/2/2017 7:00pm - 9:00pm Added new page to application, added to navigator.
