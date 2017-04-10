@@ -7,6 +7,7 @@ React native requires the android 6.0.0 sdk and the 23.0.1 build tools (They cha
 #### Sdk Manager
 After installing Android Studio click configure and select sdk manager from the drop down. Check the box for Android 6.0 and click apply. Both of these operations will take quite a while. The progress bars are notoriously inaccurate so don't worry if it feels like it's taking too long.
 ![android sdk installer ui](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/6.0_sdk.PNG)
+
 Next click on the tools tab, click the show package details box, check all the build tools after 23.0.1 and click apply.
 ![android build tools installer ui](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/build_tools.PNG)
 
@@ -14,7 +15,11 @@ Next click on the tools tab, click the show package details box, check all the b
 Grab jdk 8 from the oracle [downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) page.
 ## Environment Variables
 #### Windows
-Open the start menu and type environment variables, click on the "Edit the system environment variables" popup and select the environment variable popup. Click new and 
+Open the start menu and type environment variables, click on the "Edit the system environment variables" popup and select the environment variable popup. Click new and enter JAVA_HOME as the Variable name, followed by the path to the jdk you installed (probably something like `C:\Program Files\jdk1.8.0_xxx`
+
+![Adding environment Variable Screenshot](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/edit_environment_variable.PNG)
+
+![editing path variable screenshot](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/edit_path_variable.PNG)
 #### Mac/Linux
 # TODO
 
@@ -25,7 +30,7 @@ There are multiple ways of installing NPM on Windows machines. I would recommend
 `choco install python2`
 
 #### Mac and Linux
-Setting up npm on Mac and Linux 
+Setting up npm on Mac and Linux is similar to Windows. Use your package manager of choice ([Brew](https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/) is an excellent option for mac, Linux will probably have something suitable built in.) and install nodejs in the same way.
 
 ## Installing React Native and Dependencies
 #### React Native command line interface 
