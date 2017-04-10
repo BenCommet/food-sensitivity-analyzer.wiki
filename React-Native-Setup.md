@@ -19,8 +19,14 @@ Open the start menu and type environment variables, click on the "Edit the syste
 
 ![Adding environment Variable Screenshot](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/edit_environment_variable.PNG)
 
+After you add the JAVA_HOME variable, next add the ANDROID_HOME variable the same way. This environment variable points to the location of your sdk. You can see where the sdk is installed by looking at the android SDK manager.
+
+![android sdk install location](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/android_sdk_location.PNG)
+
 ![editing path variable screenshot](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/edit_path_variable.PNG)
 #### Mac/Linux
+For mac this [Stack Overflow's](http://stackoverflow.com/questions/19986214/setting-android-home-enviromental-variable-on-mac-os-x) first response should be all you need to get your environment variables set up.
+On linux just add the locations described above 
 # TODO
 
 ## Installing NPM
