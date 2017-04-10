@@ -12,9 +12,11 @@ Next click on the tools tab, click the show package details box, check all the b
 
 #### Java
 Grab jdk 8 from the oracle [downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) page.
-#### Environment Variables
-
-
+## Environment Variables
+#### Windows
+Open the start menu and type environment variables, click on the "Edit the system environment variables" popup and select the environment variable popup. Click new and 
+#### Mac/Linux
+# TODO
 
 ## Installing NPM
 #### Windows
