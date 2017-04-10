@@ -12,7 +12,7 @@ Next click on the tools tab, click the show package details box, check all the b
 ![android build tools installer ui](https://github.com/BenCommet/food-sensitivity-analyzer/blob/master/documentation_images/build_tools.PNG)
 
 #### Java
-Grab jdk 8 from the oracle [downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) page.
+Grab jdk 8 from the oracle [downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) page and run the file.
 ## Environment Variables
 #### Windows
 Open the start menu and type environment variables, click on the "Edit the system environment variables" popup and select the environment variable popup. Click new and enter JAVA_HOME as the Variable name, followed by the path to the jdk you installed (probably something like `C:\Program Files\jdk1.8.0_xxx`
