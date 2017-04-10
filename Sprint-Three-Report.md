@@ -1,1 +1,1 @@
-[https://docs.google.com/document/d/1tlWM2L-4rRd1LplBW6NLd01iwPCEd4fcvORtpFoxDKg/edit](https://docs.google.com/document/d/1tlWM2L-4rRd1LplBW6NLd01iwPCEd4fcvORtpFoxDKg/edit)
+[Sprint 3 Report](https://docs.google.com/a/mail.gvsu.edu/document/d/1tlWM2L-4rRd1LplBW6NLd01iwPCEd4fcvORtpFoxDKg/edit?usp=sharing)
